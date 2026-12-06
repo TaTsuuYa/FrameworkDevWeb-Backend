@@ -1,0 +1,16 @@
+[90m= [39m[34;4mApp\Models\Article[39;24m {#8007
+    [34mid[39m: [35m1[39m,
+    [34mdesignation[39m: [32m"[39m[32mClavier[39m[32m"[39m,
+    [34mprix[39m: [32m"[39m[32m120.00[39m[32m"[39m,
+    [34mstock[39m: [35m25[39m,
+    [34mcreated_at[39m: [32m"[39m[32m2026-11-26 09:24:48[39m[32m"[39m,
+    [34mupdated_at[39m: [32m"[39m[32m2026-11-26 09:24:48[39m[32m"[39m,
+    [34mfournisseur_id[39m: [35m1[39m,
+    [34mfournisseur[39m: [34;4mApp\Models\Fournisseur[39;24m {#7935
+      [34mid[39m: [35m1[39m,
+      [34mnom[39m: [32m"[39m[32mCopag[39m[32m"[39m,
+      [34mville[39m: [32m"[39m[32mTaroudant[39m[32m"[39m,
+      [34mcreated_at[39m: [32m"[39m[32m2026-11-26 09:24:06[39m[32m"[39m,
+      [34mupdated_at[39m: [32m"[39m[32m2026-11-26 09:24:06[39m[32m"[39m,
+    },
+  }
